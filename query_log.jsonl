@@ -1,0 +1,4 @@
+{"timestamp": "2026-03-16T17:59:10.128810", "query": "toxic positivity", "session_id": "session_20260316_175543", "grounding_score": 0.0, "processing_time": 1.2891, "sources_used": 0}
+{"timestamp": "2026-03-16T18:06:44.997906", "query": "toxic positivity", "session_id": "session_20260316_175543", "grounding_score": 0.5, "processing_time": 0.950455, "sources_used": 3}
+{"timestamp": "2026-03-16T18:07:53.549232", "query": "toxic positivty", "session_id": "session_20260316_175543", "grounding_score": 0.5, "processing_time": 0.278768, "sources_used": 3}
+{"timestamp": "2026-03-16T18:08:22.387012", "query": "toxic positivity", "session_id": "session_20260316_175543", "grounding_score": 0.5, "processing_time": 1.466981, "sources_used": 3}

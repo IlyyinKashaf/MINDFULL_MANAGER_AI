@@ -1,0 +1,84 @@
+{
+  "sessions": {
+    "session_20260316_175543": [
+      {
+        "role": "user",
+        "content": "toxic positivity",
+        "timestamp": "2026-03-16T17:55:53.140679",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Toxic positivity is a condition in which a person demands themselves or others to always think and act positively, while rejecting or ignoring negative emotions (Document 1, Document 2). It has also been studied as a mediator between job stressors and job performance (Document 3).",
+        "timestamp": "2026-03-16T17:55:53.141677",
+        "metadata": {
+          "grounding_score": 0.5
+        }
+      },
+      {
+        "role": "user",
+        "content": "toxic positivity",
+        "timestamp": "2026-03-16T18:06:44.990932",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Toxic positivity is the excessive and ineffective overgeneralization of a happy, optimistic state across all situations. \n            \nIn the workplace, this can manifest as dismissing legitimate concerns, forcing positivity, or invalidating emotional experiences. \nResearch shows that toxic positivity can lead to decreased psychological safety, increased burnout, and reduced employee well-being.\n\nBased on the documents I found, it's important to acknowledge both positive and negative emotions in the workplace to maintain a healthy organizational culture.",
+        "timestamp": "2026-03-16T18:06:44.992920",
+        "metadata": {
+          "grounding_score": 0.5,
+          "fallback": true
+        }
+      },
+      {
+        "role": "user",
+        "content": "toxic positivty",
+        "timestamp": "2026-03-16T18:07:53.538743",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "I apologize, but I couldn't generate a safe response. Please try rephrasing your question.",
+        "timestamp": "2026-03-16T18:07:53.540738",
+        "metadata": {
+          "grounding_score": 0.5,
+          "fallback": true
+        }
+      },
+      {
+        "role": "user",
+        "content": "toxic positivity",
+        "timestamp": "2026-03-16T18:08:22.375045",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Toxic positivity is the excessive and ineffective overgeneralization of a happy, optimistic state across all situations. \n            \nIn the workplace, this can manifest as dismissing legitimate concerns, forcing positivity, or invalidating emotional experiences. \nResearch shows that toxic positivity can lead to decreased psychological safety, increased burnout, and reduced employee well-being.\n\nBased on the documents I found, it's important to acknowledge both positive and negative emotions in the workplace to maintain a healthy organizational culture.",
+        "timestamp": "2026-03-16T18:08:22.382024",
+        "metadata": {
+          "grounding_score": 0.5,
+          "fallback": true
+        }
+      }
+    ],
+    "session_20260316_180420": [
+      {
+        "role": "user",
+        "content": "toxic positivity",
+        "timestamp": "2026-03-16T18:04:29.050994",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Toxic positivity is a condition in which a person demands themselves or others to always think and act positively, while rejecting or ignoring negative emotions (Document 1, Document 3).",
+        "timestamp": "2026-03-16T18:04:29.052988",
+        "metadata": {
+          "grounding_score": 0.7,
+          "fallback": false
+        }
+      }
+    ],
+    "session_20260316_180551": []
+  },
+  "last_updated": "2026-03-16T18:08:22.382024"
+}

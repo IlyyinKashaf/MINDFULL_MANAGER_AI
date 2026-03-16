@@ -1,0 +1,58 @@
+# Document Processing
+unstructured[pdf]
+unstructured
+python-magic-bin
+
+# Core Frameworks
+langsmith
+langchain
+langchain-core
+
+# Chunking & Text Processing
+nltk
+networkx
+
+# LlamaIndex Core
+llama-index-core
+llama-index
+
+# Embeddings - CRITICAL: Use these exact versions to avoid NumPy conflicts
+fastembed
+numpy==1.24.3  # Must be <2.0.0 for ONNX Runtime compatibility
+scikit-learn
+
+# Utilities
+python-dotenv
+tqdm
+pandas
+
+# Vector Store
+chromadb
+llama-index-vector-stores-chroma
+
+# Embeddings Integration
+llama-index-embeddings-fastembed
+
+# Retrieval
+rank-bm25
+stemmer
+scikit-learn # Already listed above
+
+# Reranking
+sentence-transformers
+
+# LLM
+groq
+llama-index-llms-groq
+# Activate your venv if not already active
+# .\venv\Scripts\activate
+llama-index-embeddings-fastembed
+llama-index-embeddings-huggingface
+# backend
+fatsapi
+# frontend 
+streamlit 
+requests 
+pandas 
+plotly 
+streamlit-option-menu

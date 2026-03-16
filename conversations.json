@@ -1,0 +1,31 @@
+{
+  "sessions": {
+    "test_session_1": [
+      {
+        "role": "user",
+        "content": "What is workplace culture?",
+        "timestamp": "2026-03-16T17:47:38.595525",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Workplace culture refers to the shared values and behaviors in an organization.",
+        "timestamp": "2026-03-16T17:47:38.596522",
+        "metadata": {}
+      },
+      {
+        "role": "user",
+        "content": "How does it affect productivity?",
+        "timestamp": "2026-03-16T17:47:38.597519",
+        "metadata": {}
+      },
+      {
+        "role": "assistant",
+        "content": "Good workplace culture increases productivity by improving employee satisfaction and engagement.",
+        "timestamp": "2026-03-16T17:47:38.598516",
+        "metadata": {}
+      }
+    ]
+  },
+  "last_updated": "2026-03-16T17:47:38.598516"
+}
